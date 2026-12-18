@@ -1,2 +1,2 @@
-# Cosmic-Audio-FX-Website
-Official website for Cosmic Audio FX, a native Linux audio enhancement application.
+# CFX - Audio
+Official website for CFX Audio, a native Linux audio enhancement application.
